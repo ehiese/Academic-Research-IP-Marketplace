@@ -160,7 +160,6 @@
     (ok new-id)
   )
 )
-
 ;; Purchase research IP
 (define-public (purchase-research (research-id uint))
   (let

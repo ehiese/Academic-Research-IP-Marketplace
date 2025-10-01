@@ -273,7 +273,6 @@
     (ok true)
   )
 )
-
 ;; Toggle research for sale status
 (define-public (toggle-for-sale (research-id uint))
   (let

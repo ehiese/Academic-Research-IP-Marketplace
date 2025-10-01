@@ -198,7 +198,6 @@
     (ok true)
   )
 )
-
 ;; Create license for research
 (define-public (create-license
   (research-id uint)

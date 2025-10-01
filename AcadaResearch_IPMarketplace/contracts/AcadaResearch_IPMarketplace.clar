@@ -254,7 +254,6 @@
     (ok true)
   )
 )
-
 ;; Update research price
 (define-public (update-research-price (research-id uint) (new-price uint))
   (let

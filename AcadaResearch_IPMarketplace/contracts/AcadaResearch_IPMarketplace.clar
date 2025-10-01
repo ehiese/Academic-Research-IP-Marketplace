@@ -234,7 +234,6 @@
     (ok new-license-id)
   )
 )
-
 ;; Accept and pay for license
 (define-public (accept-license (license-id uint))
   (let

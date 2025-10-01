@@ -291,7 +291,6 @@
     (ok true)
   )
 )
-
 ;; Add review for research
 (define-public (add-review
   (research-id uint)

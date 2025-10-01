@@ -364,7 +364,6 @@
     (ok true)
   )
 )
-
 ;; Admin: Update platform fee
 (define-public (update-platform-fee (new-fee uint))
   (begin

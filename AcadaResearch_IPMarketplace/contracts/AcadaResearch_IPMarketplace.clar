@@ -330,7 +330,6 @@
     (ok true)
   )
 )
-
 ;; Transfer research ownership
 (define-public (transfer-research (research-id uint) (new-owner principal))
   (let
